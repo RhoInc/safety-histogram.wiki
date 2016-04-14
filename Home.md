@@ -1,0 +1,32 @@
+#Overview
+safety-histogram is a javascript library built using Webcharts ([1](https://github.com/RhoInc/Webcharts), [2](https://github.com/RhoInc/webcharts-wrapper-boilerplate)) that creates an interactive histogram showing distribution of lab measures, vital signs and other measures related to safety in clinical trials. The chart uses [AdAM](http://www.cdisc.org/adam) data standard by default, but can be customized to use any data set that is one record per person per measure. Full details about chart configuration are [here](Configuration).
+
+
+#Typical Usage
+A typical chart created with safety-histogram looks like this: 
+
+![Example](img/example.png)
+
+And the code to initialize the chart looks like this: 
+
+```javascript
+
+   var div = 'body';
+    var settings = {
+        time_col: "VISITNUM",
+        measure_col: "test",
+        value_col: "stresn",
+        unit_col: "stresu"
+    };
+
+    var dataFile = 'labs_vitals.csv';
+    d3.csv(dataFile, function (data){
+        safetyHistogram(div, settings).init(data);
+    });
+```
+
+Click [here]() (_coming soon_) to open an interactive version of the chart shown here. 
+
+#Examples
+
+- [Safety Histogram using Sample Data]() (_coming soon_)
