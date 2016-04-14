@@ -5,9 +5,9 @@ safety-histogram is a javascript library built using Webcharts ([1](https://gith
 #Typical Usage
 A typical chart created with safety-histogram looks like this: 
 
-![Example](https://raw.githubusercontent.com/wiki/RhoInc/safety-histogram/img/example.PNG)
+![Example](https://github.com/RhoInc/safety-histogram/wiki/img/example.PNG)
 
-And the code to initialize the chart looks like this: 
+Users can filter the histogram using the controls at the top of the page and can create a linked listing by clicking a bar. The code to initialize the chart looks like this: 
 
 ```javascript
 
