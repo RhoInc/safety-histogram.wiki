@@ -5,7 +5,7 @@ safety-histogram is a javascript library built using Webcharts ([1](https://gith
 #Typical Usage
 A typical chart created with safety-histogram looks like this: 
 
-![Example](img/example.png)
+![Example](https://raw.githubusercontent.com/wiki/RhoInc/safety-histogram/img/example.PNG)
 
 And the code to initialize the chart looks like this: 
 
