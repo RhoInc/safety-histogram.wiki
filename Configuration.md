@@ -14,15 +14,15 @@ Several custom settings that are not available in the base Webcharts library hav
 | normal_col_high   | Normal Range - High | Upper limit of expected measure normal values | STRNHI  |           |
 
 #Custom appearance Settings
-Three additional custom settings not used for data mapping are included in this library
+Two additional custom settings not used for data mapping are included in this library
 
-##settings.start_value
+| Parameter           | default                | details                                           |
+|---------------------|------------------------|---------------------------------------------------|
+| start_value            | null                   | Specifies a value of `settings.measure_col` to be displayed when the chart is loaded                                                   |
+| misssingValues         | ["NA",""]               | An array of values (found in `settings.value_col`) to be ignored when rendering the histogram                                        |
 
-##settings.rotateX
-
-##settings.missingValues
-
-#Webcharts Settings
+# Webcharts Settings 
+The following webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. Additional documentation for each setting is available in the [webcharts wiki](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) 
 
 | Parameter           | default                | details                                           |
 |---------------------|------------------------|---------------------------------------------------|
@@ -40,7 +40,7 @@ Three additional custom settings not used for data mapping are included in this 
 | legend.mark         | "square"               |                                                   |
 | legend.label        | "cohort"               |                                                   |
 | marks[0].type       | "bar"                  |                                                   |
-| marks[0].per        | See Details            | Synced to current value of `settings.value_col`   |
+| marks[0].per        | _See details_            | Synced to current value of `settings.value_col`   |
 | marks[0].attributes | {'fill-opacity': .75 } |                                                   |
 | marks[0].summarizeX | "count"                |                                                   |
 | marks[0].summarizeY | "mean"                 |                                                   |
@@ -48,13 +48,12 @@ Three additional custom settings not used for data mapping are included in this 
 | aspect              | 1.66                   |                                                   |
 
 #Controls
-Default controls.
+Default controls. All are based on columns established the [custom data mappings](https://github.com/RhoInc/safety-histogram/wiki/Configuration/_edit#custom-data-mappings). 
 
 
 | Control Type | Column/Setting       | Control Object                                                                                                             |
 |--------------|----------------------|----------------------------------------------------------------------------------------------------------------------------|
-| Setting      | y.sort               | {label: "Sort Ptcpts", type: "dropdown", option: "y.sort", values: ["earliest", "alphabetical-descending"], require: true} |
-| Filter       | AEBODSYS             | {label: "AEBODSYS", type: "subsetter", value_col: "AEBODSYS"}                                                              |
-| Filter       | Subject ID           | {label: "Subject ID", type: "subsetter", value_col: "USUBJID"}                                                             |
-| Filter       | Related to Treatment | {label: "Related to Treatment", type: "subsetter", value_col: "AEREL"}                                                     |
-| Filter       | Severity             | {label: "Severity", type: "subsetter", value_col: "AESEV", multiple: true}                                                 |
+| Filter       | `settings.measure_col`| {label: "Lab test", type: "subsetter"}                                                              |
+| Filter       | `settings.sex_col`           | {label: "Sex", type: "subsetter"}                                                             |
+| Filter       | `settings.race_col` | {label: "Race", type: "subsetter"}                                                     |
+| Filter       | `settings.time_col` | {label: "Visit", type: "subsetter",  multiple: true}                                                 |
