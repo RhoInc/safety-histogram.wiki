@@ -19,7 +19,7 @@ Two additional custom settings not used for data mapping are included in this li
 | Parameter           | default                | details                                           |
 |---------------------|------------------------|---------------------------------------------------|
 | start_value            | null                   | Specifies a value of `settings.measure_col` to be displayed when the chart is loaded                                                   |
-| misssingValues         | ["NA",""]               | An array of values (found in `settings.value_col`) to be ignored when rendering the histogram                                        |
+| missingValues         | ["NA",""]               | An array of values (found in `settings.value_col`) to be ignored when rendering the histogram                                        |
 
 # Webcharts Settings 
 The following webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. Additional documentation for each setting is available in the [webcharts wiki](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) 
