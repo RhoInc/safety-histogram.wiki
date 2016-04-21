@@ -1,7 +1,7 @@
 #Custom Data Mappings
 Several custom settings that are not available in the base Webcharts library have been added to the safety histogram chart to facilitate data mapping. Default values are provided to map data from the AdAM data standard to the webcharts configuration object. The defaults can be overwritten to use other data standards by the user, when initializing a chart.
 
-| Settings variable | Variable            | Description                                   | default | required? |
+| Settings variable | Variable            | Description                                   | Default | Required? |
 |-------------------|---------------------|-----------------------------------------------|---------|-----------|
 | id_col            | Participant ID      | Unique participant identifier                 | USUBJID | Y         |
 | time_col          | Measure Timing      | Timing of collection                          | VISITN  | Y         |
