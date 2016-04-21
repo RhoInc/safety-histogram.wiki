@@ -48,7 +48,7 @@ The following webcharts settings are provided by default, but can be overwritten
 | aspect              | 1.66                   |                                                   |
 
 #Controls
-Default controls. All are based on columns established the [custom data mappings](Configuration#custom-data-mappings). 
+Default controls are based on columns established in the [custom data mappings](Configuration#custom-data-mappings). 
 
 
 | Control Type | Column/Setting       | Control Object                                                                                                             |
