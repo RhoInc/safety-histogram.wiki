@@ -14,7 +14,7 @@ Several custom settings that are not available in the base Webcharts library hav
 | normal_col_high   | Normal Range - High | Upper limit of expected measure normal values | STRNHI  |           |
 
 #Custom appearance Settings
-Two additional custom settings not used for data mapping are included in this library.
+Two additional custom settings, not used for data mapping, are included in this library.
 
 | Parameter           | Default                | Details                                           |
 |---------------------|------------------------|---------------------------------------------------|
