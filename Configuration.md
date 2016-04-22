@@ -1,5 +1,6 @@
 #Custom Data Mappings
-Several custom settings that are not available in the base Webcharts library have been added to the safety histogram chart to facilitate data mapping. Default values are provided to map data from the AdAM data standard to the webcharts configuration object. The defaults can be overwritten to use other data standards by the user, when initializing a chart.
+Several custom settings that are not available in the base Webcharts library have been added to the safety histogram chart to facilitate data mapping. Default values are provided to map data from the AdAM data standard to the w
+Webcharts configuration object. The defaults can be overwritten to use other data standards by the user, when initializing a chart.
 
 | Settings Variable | Variable            | Description                                   | Default | Required? |
 |-------------------|---------------------|-----------------------------------------------|---------|-----------|
@@ -22,7 +23,7 @@ Two additional custom settings, not used for data mapping, are included in this 
 | missingValues         | ["NA",""]               | An array of values (found in `settings.value_col`) to be ignored when rendering the histogram                                        |
 
 # Webcharts Settings 
-The following webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. Additional documentation for each setting is available in the [webcharts wiki](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) 
+The following Webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. Additional documentation for each setting is available in the [Webcharts wiki](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) 
 
 | Parameter           | Default                | Details                                           |
 |---------------------|------------------------|---------------------------------------------------|
