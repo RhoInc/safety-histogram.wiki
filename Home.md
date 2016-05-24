@@ -30,3 +30,4 @@ Click [here](http://bl.ocks.org/jwildfire/f33aabd9b68cbf7fab506776129f019e) to o
 #Examples
 
 - [Safety Histogram using Sample Data](http://bl.ocks.org/jwildfire/f33aabd9b68cbf7fab506776129f019e)
+- [Safety Histogram for ChartFoundry/React](http://bl.ocks.org/jwildfire/c9e2921843bd05064d3b24e0928a0048)
