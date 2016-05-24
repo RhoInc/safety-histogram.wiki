@@ -25,8 +25,8 @@ Users can filter the histogram using the controls at the top of the page and can
     });
 ```
 
-Click [here]() (_coming soon_) to open an interactive version of the chart shown here. 
+Click [here](http://bl.ocks.org/jwildfire/f33aabd9b68cbf7fab506776129f019e) to open an interactive version of the chart shown here. 
 
 #Examples
 
-- [Safety Histogram using Sample Data]() (_coming soon_)
+- [Safety Histogram using Sample Data](http://bl.ocks.org/jwildfire/f33aabd9b68cbf7fab506776129f019e)
