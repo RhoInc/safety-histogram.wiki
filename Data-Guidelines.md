@@ -7,11 +7,8 @@ The following columns are expected in a data file used to create a safety histog
 | Settings Variable | Variable            | Description                                   | Default | Required? |
 |-------------------|---------------------|-----------------------------------------------|---------|-----------|
 | id_col            | Participant ID      | Unique participant identifier                 | USUBJID | Y         |
-| time_col          | Measure Timing      | Timing of collection                          | VISITN  | Y         |
 | measure_col       | Measure             | Name of measure                               | TEST    | Y         |
 | value_col         | Value               | Value of measure                              | STRESN  | Y         |
-| unit_col          | Unit                | Unit of measure                               | STRESU  | Y         |
-| sex_col           | Sex                 | Participant sex                               | SEX     | Y         |
-| race_col          | Race                | Participant race                              | RACE    | Y         |
+| unit_col          | Unit                | Unit of measure                               | STRESU  |           |
 | normal_col_low    | Normal Range - Low  | Lower limit of expected measure normal values | STRNLO  |           |
 | normal_col_high   | Normal Range - High | Upper limit of expected measure normal values | STRNHI  |           |
