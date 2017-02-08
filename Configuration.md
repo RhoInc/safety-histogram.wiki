@@ -1,4 +1,4 @@
-#Renderer Settings
+#Custom Renderer Settings
 Several custom settings that are not available in the base Webcharts library have been added to the safety histogram chart to facilitate data mapping. Default values are provided to map data from the AdAM data standard to the w
 Webcharts configuration object. The defaults can be overwritten to use other data standards by the user, when initializing a chart.
 
