@@ -80,8 +80,6 @@ Flag indicated whether to rotate the x-axis labels by 45 degrees.
 
 **default:** `true`
 
-**default:** `null` (First values that appears in the data is used by default)
-
 ## config.start_value
 `string`
 
