@@ -2,49 +2,46 @@
 Several custom settings that are not available in the base Webcharts library have been added to the safety histogram chart to facilitate data mapping. Default values are provided to map data from the AdAM data standard to the w
 Webcharts configuration object. The defaults can be overwritten to use other data standards by the user, when initializing a chart.
 
-
-
-#Custom appearance Settings
-Two additional custom settings, not used for data mapping, are included in this library.
-
-| Parameter           | Default                | Details                                           |
-|---------------------|------------------------|---------------------------------------------------|
-| start_value            | null                   | Specifies a value of `settings.measure_col` to be displayed when the chart is loaded                                                   |
-| missingValues         | ["NA",""]               | An array of values (found in `settings.value_col`) to be ignored when rendering the histogram                                        |
+#value_col: 'STRESN',
+#measure_col: 'TEST',
+#unit_col: 'STRESU',
+#normal_range: true,
+#normal_col_low: 'STNRLO',
+#normal_col_high: 'STNRHI',
+#id_col: 'USUBJID',
+#filters: null,
+#details: null,
+#start_value: null,
+#missingValues: ['','NA','N/A'],
 
 # Webcharts Settings 
-The following Webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. Additional documentation for each setting is available in the [Webcharts wiki](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) 
+Many webcharts appearence settings are set by default in [this file](). Defaults are as follows, and can be overwritten by the user: 
 
-| Parameter           | Default                | Details                                           |
-|---------------------|------------------------|---------------------------------------------------|
-| x.label             | null                   |                                                   |
-| x.type              | 'linear'               |                                                   |
-| x.bin               | 25                     |                                                   |
-| x.behavior          | flex                   |                                                   |
-| x.format            | '.1f'                  |                                                   |
-| x.label             | _See details_          | Synced to current value of `settings.start_value` |
-| x.column            | _See details_          | Synced to current value of `settings.value_col`   |
-| y.label             | '# of Measures'        |                                                   |
-| y.type              | 'linear'               |                                                   |
-| y.column            | null                   |                                                   |
-| y.domain            | [0,null]               | Require y-axis to start at 0.                     |
-| legend.mark         | "square"               |                                                   |
-| legend.label        | "cohort"               |                                                   |
-| marks[0].type       | "bar"                  |                                                   |
-| marks[0].per        | _See details_          | Synced to current value of `settings.value_col`   |
-| marks[0].attributes | {'fill-opacity': .75 } |                                                   |
-| marks[0].summarizeX | "count"                |                                                   |
-| marks[0].summarizeY | "mean"                 |                                                   |
-| max_width           | 800                    |                                                   |
-| aspect              | 1.66                   |                                                   |
-
-#Controls
-Default controls are based on columns established in the [custom data mappings](Configuration#custom-data-mappings). 
-
-
-| Control Type | Column/Setting       | Control Object                                                                                                             |
-|--------------|----------------------|----------------------------------------------------------------------------------------------------------------------------|
-| Filter       | `settings.measure_col`| {label: "Lab test", type: "subsetter"}                                                              |
-| Filter       | `settings.sex_col`           | {label: "Sex", type: "subsetter"}                                                             |
-| Filter       | `settings.race_col` | {label: "Race", type: "subsetter"}                                                     |
-| Filter       | `settings.time_col` | {label: "Visit", type: "subsetter",  multiple: true}                                                 |
+```javascript
+  //Standard webcharts settings
+    x:{
+        'column':null, // set in syncSettings()
+        'label':null, // set in syncSettings()
+        'type':'linear',
+        'bin':25,
+        'behavior':'flex',
+        'format':'.1f'
+    },
+    y:{
+        'label':'# of Observations',
+        'type':'linear',
+        'behavior': 'flex',
+        'column':'',
+        'domain':[0,null]
+    },
+    marks:[
+        {
+            'per':[], // set in syncSettings()
+            'type':'bar',
+            'summarizeY':'count',
+            'summarizeX':'mean',
+            'attributes':{'fill-opacity':0.75}
+        }
+    ],
+    aspect: 3
+```
