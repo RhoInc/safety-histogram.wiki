@@ -10,6 +10,13 @@ In addition, Several custom settings, not available in the base Webcharts librar
 
 An object whose properties describe the chart in its entirety, including axes, labels, marks to be drawn, etc.
 
+## config.id_col
+`string`
+
+Field in the `data` object containing the unique ID for the participant.  
+
+**default:** `"USUBJID"`
+
 ## config.value_col
 `character`
 
@@ -52,12 +59,28 @@ Field in the `data` object containing the upper limit of the normal range.
 
 **default:** `"STNRHI"`
 
-## config.id_col
+## config.start_value
 `string`
 
-Field in the `data` object containing the unique ID for the participant.  
+Value of `config.measure_col` to be rendered in the histogram and shown in the measures control when the page loads. 
 
-**default:** `"USUBJID"`
+**default:** `null` (First values that appears in the data is used by default)
+
+## config.missingValues
+`array`
+
+Array of values for the `config.value_col` filed in the `data` object that should be parsed as missing when rendering the chart. 
+
+**default:** `['','NA','N/A']`
+
+## config.rotateX
+`boolean`
+
+Flag indicated whether to rotate the x-axis labels by 45 degrees. 
+
+**default:** `true`
+
+**default:** `null` (First values that appears in the data is used by default)
 
 ## config.start_value
 `string`
@@ -90,12 +113,12 @@ An array of objects specifying which fields should be included in the details ta
 
 **default:** `null`
 
-### filters[].value_col
+### details[].value_col
 `character`
 
 Field in the `data` object to be shown in the details table.
 
-### filters[].label
+### details[].label
 `character`
 
 Label for the details table header.  
