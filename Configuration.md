@@ -1,5 +1,6 @@
 #Overview
-The most straightforward way to customize a SafetyHistogram is by using a configuration object whose properties describe the chart's behavior and appearance. Since the Safety Histgram is a webcharts `charts` object, many default settings for `chart` objects are set in the [defaultSettings.js file]() as [described below](#webcharts-chart-settings), refer to the [webcharts documentation]() for more details on these settings. 
+
+The most straightforward way to customize a SafetyHistogram is by using a configuration object whose properties describe the chart's behavior and appearance. Since the Safety Histgram is a Webcharts `chart` object, many default webcharts settings are set in the [defaultSettings.js file](https://github.com/RhoInc/safety-histogram/blob/master/src/default-settings.js) as [described below](#Webcharts-Settings), refer to the [webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings. 
 
 In addition, Several custom settings, not available in the base Webcharts library, have been added to the safety histogram chart to facilitate data mapping and other custom functionality. These custom settings are described in detail below. All defaults can be over-written by users, when creating a safety histogram. 
 
@@ -8,7 +9,6 @@ In addition, Several custom settings, not available in the base Webcharts librar
 `object`
 
 An object whose properties describe the chart in its entirety, including axes, labels, marks to be drawn, etc.
-
 
 ## config.value_col
 `character`
@@ -73,9 +73,15 @@ An array of objects specifying categorical data filters to be included with the 
 
 **default:** `null`
 
-### filters[].asda
+### filters[].value_col
 `character`
 
+Field in the `data` object to be used for the filter. All values treated as categorical. 
+
+### filters[].label
+`character`
+
+Label for the filter.  
 
 ## config.details
 `array`
@@ -84,19 +90,24 @@ An array of objects specifying which fields should be included in the details ta
 
 **default:** `null`
 
-### details[].asda
+### filters[].value_col
 `character`
 
+Field in the `data` object to be shown in the details table.
 
+### filters[].label
+`character`
+
+Label for the details table header.  
 
 # Webcharts Settings 
-Many webcharts appearence settings are set by default in [this file](). Defaults are as follows, and can be overwritten by the user: 
+Many Webcharts appearance settings are set by default in the [defaultSettings.js file](https://github.com/RhoInc/safety-histogram/blob/master/src/default-settings.js). Defaults are as follows, and can be overwritten by the user: 
 
 ```javascript
   //Standard webcharts settings
     x:{
-        'column':null, // set in syncSettings()
-        'label':null, // set in syncSettings()
+        'column':null, // set using config.value_col
+        'label':null, // set using config.start_value
         'type':'linear',
         'bin':25,
         'behavior':'flex',
@@ -111,7 +122,7 @@ Many webcharts appearence settings are set by default in [this file](). Defaults
     },
     marks:[
         {
-            'per':[], // set in syncSettings()
+            'per':[], // set using config.value_col
             'type':'bar',
             'summarizeY':'count',
             'summarizeX':'mean',
