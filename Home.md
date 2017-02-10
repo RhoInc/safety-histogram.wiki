@@ -5,9 +5,9 @@ safety-histogram is a JavaScript library, built using Webcharts ([1](https://git
 
 End users can interact with the data in 5 ways:
 * Filter data by certain criteria
-* Display metadata on mouse-hover
-* Display normal ranges for certain variables
 * Display the number and percentage of participants included in the data
+* Display normal ranges for certain variables
+* Display metadata on mouse-hover
 * Expand data bars to show linked table containing details about individual subjects and their data
 
 # User Requirements
