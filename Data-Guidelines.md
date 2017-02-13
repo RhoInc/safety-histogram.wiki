@@ -1,5 +1,5 @@
 # Data Guidelines
-Safety histograms are initialized using JSON data files that match the format created by [d3.csv()](https://github.com/mbostock/d3/wiki/CSV). The chart is configured to use the AdAM data standards by default, but can be customized to work with any data set contains one row per measure or interest, and includes the required columns shown [here](https://github.com/RhoInc/safety-histogram/wiki/Configuration#custom-data-mappings). 
+Safety histograms are initialized using JSON data files that match the format created by [d3.csv()](https://github.com/mbostock/d3/wiki/CSV). The chart is configured to use the AdAM data standards by default, but can be customized to work with any data set contains one row per measure or interest, and includes the required columns shown specified below. 
 
 # Data Specification for Default Chart
 The following columns are expected in a data file used to create a safety histogram. 
