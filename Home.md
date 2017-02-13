@@ -6,10 +6,10 @@ safety-histogram is a JavaScript library, built using Webcharts ([1](https://git
 Users can:
 * See the histogram for a single measure of interest
 * See the number and percentage of participants displayed in the current view (updates with each user interaction)
-* Change the the measure of interest
+* Change the the measure of interest, and see an updated chart
 * Display metadata when hovering over a bar
 * Click a bars in the histogram to show a linked listing of the underlying data
-* Filter the histogram for selected criteria (optional)
+* Filter the histogram for selected criteria, and see an updated chart (optional)
 * Show or hide normal ranges for the selected measure (optional)
 
 #Typical Usage
