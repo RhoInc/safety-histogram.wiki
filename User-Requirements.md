@@ -4,7 +4,7 @@ Users can interact with a safety histogram in the following ways.
 ## Filter by Measure
 This drop-down menu is used to filter the lab variable that is displayed in the chart. The default measure is set to the first variable in the data set, but the default value can be adjusted to any measure upon the project team's request. Users can select any pre-defined measure in this filter.  Selecting a measure will display the range of the measure and the number of observations collected for this variable.
 	
-## Filter by pre-selected characteristics
+## Filter by Pre-selected Characteristics
 The chart can be configured to have any number of data filters. Each specified filter has a drop-down menu that is used to filter the visit data that is displayed in the chart.
 
 ## Total Participants Shown
