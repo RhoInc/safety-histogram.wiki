@@ -59,9 +59,8 @@ d3.csv('../data/ADBDS.csv', function(data) {
 });
 ```
 
-Click [here](http://bl.ocks.org/jwildfire/f33aabd9b68cbf7fab506776129f019e) to open an interactive example.
+Click [here](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/safety-histogram/) to open an interactive example.
 
 #Examples
 
-- [Safety Histogram using Sample Data](http://bl.ocks.org/jwildfire/f33aabd9b68cbf7fab506776129f019e)
-- [Safety Histogram for ChartFoundry/React](http://bl.ocks.org/jwildfire/c9e2921843bd05064d3b24e0928a0048)
+- [Safety Histogram with defaults](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/safety-histogram/)
