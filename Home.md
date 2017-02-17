@@ -23,7 +23,7 @@ Users can filter the histogram using the controls at the top of the page and can
 safetyHistogram('#chartLocation', {}).init(data);
 ```
 
-The code to load a delimited data set and initialize the chart above, with filters and simple data mappings, looks like this: 
+The code to load a comma-delimited data set and initialize the customized chart, with filters and simple data mappings, looks like this: 
 
 ```javascript
 const settings =
@@ -32,7 +32,6 @@ const settings =
         ,   {value_col: 'SITEID',   label: 'Site ID'},
         ,   {value_col: 'SEX',      label: 'Sex'},
         ,   {value_col: 'RACE',     label: 'Race'}
-        ,   {value_col: 'QUERYFL',  label: 'Open Query?'}
         ]
     ,start_value: 'POTASSIUM'
     ,details: [
@@ -45,16 +44,10 @@ const settings =
         {value_col: 'STNRLO'      , label: 'LLN' },
         {value_col: 'STRESN'      , label: 'Result'}, 
         {value_col: 'STNRHI'      , label: 'ULN' },
-        {value_col: 'STRESU'      , label: 'Units' },
-        {value_col: 'queryDetails', label: 'Query Details'}]
+        {value_col: 'STRESU'      , label: 'Units' }
     };
 
 d3.csv('../data/ADBDS.csv', function(data) {
-    data.forEach(function(d) {
-        d.QUERYFL = (d.STRESN < d.STNRLO || d.STRESN > d.STNRHI) ? 'Y' : 'N';
-        d.queryDetails = d.QUERYFL === 'Y' ? 'Query occurred on study day ' + d.DY + '.  Participant behaved querulously, registering a query-inducing ' + d.STRESN + '.': ' ';
-    });
-
     safetyHistogram('#safety-histogram .content', settings).init(data);
 });
 ```
