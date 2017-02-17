@@ -13,4 +13,4 @@ The following columns are expected in a data file used to create a safety histog
 | normal_col_low    | Normal Range - Low  | Lower limit of expected measure normal values | STRNLO  |           |
 | normal_col_high   | Normal Range - High | Upper limit of expected measure normal values | STRNHI  |           |
 
-No customization is needed to initialize a chart when the `data` object contains all default variables. Just pass an empty object for settings (`{}`) and initialize the chart like so: `safetyHistogram("body",{}).init(data)`
+No customization is needed to initialize a chart when the `data` object contains all default variables above. Just pass an empty object (`{}`) for `settings` and initialize the chart like so: `safetyHistogram("body",{}).init(data)`
