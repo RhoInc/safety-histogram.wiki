@@ -1,127 +1,113 @@
 #Overview
 
-The most straightforward way to customize a SafetyHistogram is by using a configuration object whose properties describe the chart's behavior and appearance. Since the Safety Histogram is a Webcharts `chart` object, many default webcharts settings are set in the [defaultSettings.js file](https://github.com/RhoInc/safety-histogram/blob/master/src/default-settings.js) as [described below](#Webcharts-Settings). Refer to the [webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings. 
+The most straightforward way to customize a SafetyHistogram is by using a configuration object whose properties describe the chart's behavior and appearance. Since the Safety Histogram is a Webcharts `chart` object, many default Webcharts settings are set in the [defaultSettings.js file](https://github.com/RhoInc/safety-histogram/blob/master/src/defaultSettings.js) as [described below](#Webcharts-Settings). Refer to the [Webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings. 
 
-In addition to the standard Webcharts settings, several custom settings, not available in the base Webcharts library, have been added to the safety histogram chart to facilitate data mapping and other custom functionality. These custom settings are described in detail below. All defaults can be over-written by users, when creating a safety histogram. 
+In addition to the standard Webcharts settings several custom settings not available in the base Webcharts library have been added to the AE Timelines to facilitate data mapping and other custom functionality. These custom settings are described in detail below. All defaults can be overwritten by users.
 
 # config
 `object`
 
-An object whose properties describe the chart in its entirety, including axes, labels, marks to be drawn, etc.
+an object whose properties describe the chart in its entirety, including axes, labels, marks to be drawn, etc
 
 ## config.id_col
 `string`
 
-Field in the `data` object containing the unique ID for the participant.  
+field in the `data` object containing the unique ID for the participant
 
 **default:** `"USUBJID"`
 
 ## config.value_col
 `character`
 
-Field in the `data` object containing numeric results in thepassed to the chart. The field values are parsed to numeric before rendering and non-numeric values found in the data are removed with a notification thrown to the log. 
+field in the `data` object containing numeric results; non-numeric values found in the data are removed with a notification thrown to the log
 
 **default:** `"STRESN"`
 
 ## config.measure_col
 `string`
 
-Field in the `data` object containing the name of the test (example values: "Diastolic Blood Pressure", "Weight"). 
+field in the `data` object containing the name of the outcome (example values: 'Temperature', 'Red blood cell count', 'Sodium')
 
 **default:** `"TEST"`
 
 ## config.unit_col
 `string`
 
-Field in the `data` object containing the units for the values specified in `config.measure_col` (example values: "mmHg", "kg"). 
+field in the `data` object containing the units for the values specified in `config.measure_col` (example values: '°C', 'x10¹²/L', 'mmol/L')
 
 **default:** `"STRESU"`
 
 ## config.normal_range
 `boolean`
 
-Specifies whether normal ranges should be shown in the histogram.  
+specifies whether normal ranges will be displayed in the histogram
 
 **default:** `true`
 
 ## config.normal_col_low
 `string`
 
-Field in the `data` object containing the lower limit of the normal range.  
+field in the `data` object containing the lower limit of the normal range
 
 **default:** `"STNRLO"`
 
 ## config.normal_col_high
 `string`
 
-Field in the `data` object containing the upper limit of the normal range.  
+field in the `data` object containing the upper limit of the normal range
 
 **default:** `"STNRHI"`
 
 ## config.start_value
 `string`
 
-Value of `config.measure_col` to be rendered in the histogram and shown in the measures control when the page loads. 
+value of `config.measure_col` to be rendered in the histogram and shown in the measures control when the page loads
 
-**default:** `null` (First values that appears in the data is used by default)
+**default:** `null` (first value in data)
 
 ## config.missingValues
 `array`
 
-Array of values for the `config.value_col` filed in the `data` object that should be parsed as missing when rendering the chart. 
+array of values for the `config.value_col` field in the `data` object that should be parsed as missing when rendering the chart
 
 **default:** `['','NA','N/A']`
-
-## config.rotateX
-`boolean`
-
-Flag indicated whether to rotate the x-axis labels by 45 degrees. 
-
-**default:** `true`
-
-## config.start_value
-`string`
-
-Value of `config.measure_col` to be rendered in the histogram and shown in the measures control when the page loads. 
-
-**default:** `null` (First values that appears in the data is used by default)
 
 ## config.filters
 `array`
 
-An array of objects specifying categorical data filters to be included with the histogram. 
+array of objects defining categorical data filters to be included with the histogram
 
 **default:** `null`
 
 ### filters[].value_col
 `character`
 
-Field in the `data` object to be used for the filter. All values treated as categorical. 
+field in the `data` object to be used for the filter; all values treated as categorical
 
 ### filters[].label
 `character`
 
-Label for the filter.  
+filter label
 
 ## config.details
 `array`
 
-An array of objects specifying which fields should be included in the details table generated by clicking a bar of the histogram.  
+array of objects specifying which fields should be included in the details table generated by clicking a bar of the histogram
 
 **default:** `null`
 
 ### details[].value_col
 `character`
 
-Field in the `data` object to be shown in the details table.
+field in the `data` object to be shown in the details table
 
 ### details[].label
 `character`
 
-Label for the details table header.  
+details table column header
 
-# Webcharts Settings 
-Many Webcharts appearance settings are set by default in the [defaultSettings.js file](https://github.com/RhoInc/safety-histogram/blob/master/src/default-settings.js). Defaults are as follows, and can be overwritten by the user: 
+# Webcharts Settings
+Many Webcharts appearance settings are set by default in the [defaultSettings.js file](https://github.com/RhoInc/safety-histogram/blob/master/src/defaultSettings.js). Defaults are as follows, and can be overwritten by the user: 
 
 ```javascript
   //Standard webcharts settings
