@@ -1,5 +1,9 @@
 #Overview
-safety-histogram is a JavaScript library, built using Webcharts ([1](https://github.com/RhoInc/Webcharts), [2](https://github.com/RhoInc/webcharts-wrapper-boilerplate)), that creates an interactive histogram showing the distribution of lab measures, vital signs, and other measures related to safety in clinical trials. The chart uses [SDTM](http://www.cdisc.org/sdtm) data standards by default, but can be customized to use any data set that contains one record per person per measure. Full details about chart configuration are [here](Configuration).
+safety-histogram is a JavaScript library, built using Webcharts ([1](https://github.com/RhoInc/Webcharts), [2](https://github.com/RhoInc/webcharts-wrapper-boilerplate)), that creates an interactive histogram showing the distribution of lab measures, vital signs, and other measures related to safety in clinical trials. A typical chart created with safety-histogram looks like this: 
+
+![Example](https://github.com/RhoInc/safety-histogram/wiki/img/example.PNG)
+
+The chart uses [SDTM](http://www.cdisc.org/sdtm) data standards by default, but can be customized to use any data set that contains one record per person per measure. Full details about chart configuration are [here](Configuration).
 
 Users can:
 * See the histogram for a single measure of interest
@@ -11,11 +15,8 @@ Users can:
 * Show or hide normal ranges for the selected measure (optional)
 
 #Typical Usage
-A typical chart created with safety-histogram looks like this: 
 
-![Example](https://github.com/RhoInc/safety-histogram/wiki/img/example.PNG)
-
-Users can filter the histogram using the controls at the top of the page and can create a linked listing by clicking a bar. In the simplest case, using a dataset matching all default requirements, the chart can be created with a single line of code.
+In the simplest case, using a dataset matching all default requirements, the chart can be created with a single line of code.
 
 ```javascript
 safetyHistogram('#chartLocation', {}).init(data);
