@@ -1,8 +1,8 @@
 # Data Guidelines
-Safety histograms are initialized using JSON data files that match the format created by [d3.csv()](https://github.com/mbostock/d3/wiki/CSV). The chart is configured to use the AdAM data standards by default, but can be customized to work with any data set contains one row per measure or interest, and includes the required columns shown specified below. 
+Safety Histogram is initialized with JSON data files that match the format created by [d3.csv()](https://github.com/d3/d3-3.x-api-reference/blob/master/CSV.md). The chart expects an [ADaM-esque](https://www.cdisc.org/system/files/members/standard/foundational/adam/analysis_data_model_v2.1.pdf) data structure by default, but can be customized to work with any dataset that contains one row per participant per time point per measure and includes the required columns specified below.
 
 # Data Specification for Default Chart
-The following columns are expected in a data file used to create a safety histogram. 
+The following columns are expected in a data file used to create an instance of Safety Histogram.
 
 | Settings Variable | Variable            | Description                                   | Default | Required? |
 |-------------------|---------------------|-----------------------------------------------|---------|-----------|
@@ -13,4 +13,4 @@ The following columns are expected in a data file used to create a safety histog
 | normal_col_low    | Normal Range - Low  | Lower limit of expected measure normal values | STRNLO  |           |
 | normal_col_high   | Normal Range - High | Upper limit of expected measure normal values | STRNHI  |           |
 
-No customization is needed to initialize a chart when the `data` object contains all default variables above. Just pass an empty object (`{}`) for `settings` and initialize the chart like so: `safetyHistogram("body",{}).init(data)`
+No customization is needed to initialize a chart when the `data` object contains all default variables above. Just pass an empty object (`{}`) for `settings` and initialize the chart like so: `safetyHistogram('body', {}).init(data)`.
