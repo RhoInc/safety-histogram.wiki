@@ -3,7 +3,7 @@ Safety Histogram is initialized with JSON data files that match the format creat
 
 # Default Chart
 
-The following columns are expected in a data file used to create an instance of AE Timelines. An example chart using this configuration is found [here](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/safety-histogram/).
+The following columns are expected in a data file used to create an instance of AE Timelines. A sample chart using this configuration is found [here](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/safety-histogram/).
 
 ## Data Specification
 | Settings Variable | Variable            | Default | Required? |
@@ -20,7 +20,7 @@ No customization is needed to initialize a chart when the `data` object contains
 Just pass an empty object (`{}`) for `settings` and initialize the chart like so: `safetyHistogram('body', {}).init(data)`.
 
 # Customized Chart with Queries
-The following data specs and chart settings can be used to create a chart with several custom filters, including Sex, Race and Query Status. An example chart using this configuration is found [here](https://rhoinc.github.io/viz-library/examples/0011-safetyExplorer-queries/safety-histogram/).
+The following data specs and chart settings can be used to create a chart with several custom filters, including Sex, Race and Query Status. A sample chart using this configuration is found [here](https://rhoinc.github.io/viz-library/examples/0011-safetyExplorer-queries/safety-histogram/).
 
 ## Data Specification
 | Settings Variable | Variable            | Default | Required? |
