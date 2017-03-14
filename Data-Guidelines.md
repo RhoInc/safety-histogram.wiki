@@ -37,7 +37,7 @@ The following data specs and chart settings can be used to create a chart with s
 | filter            | Sex                 | SEX     | Y         |
 | filter            | Race                     | RACE         | Y         |
 | filter            | Query Flag ("Y" for yes) | QUERYFL      | Y         |
-| filter            | Query Details            | QUERYDETAILS | Y         |
+| details            | Query Details            | QUERYDETAILS | Y         |
 
 ## Settings Object
 ```
