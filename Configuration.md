@@ -1,4 +1,4 @@
-#Overview
+# Overview
 
 The most straightforward way to customize a Safety Histogram is by using a configuration object whose properties describe the chart's behavior and appearance. Since the Safety Histogram is a Webcharts `chart` object, many default Webcharts settings are set in the [defaultSettings.js file](https://github.com/RhoInc/safety-histogram/blob/master/src/default-settings.js) as [described below](#Webcharts-Settings). Refer to the [Webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings. 
 
