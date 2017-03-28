@@ -1,4 +1,4 @@
-#Overview
+# Overview
 safety-histogram is a JavaScript library, built using Webcharts ([1](https://github.com/RhoInc/Webcharts), [2](https://github.com/RhoInc/webcharts-wrapper-boilerplate)), that creates an interactive histogram showing the distribution of lab measures, vital signs, and other measures related to safety in clinical trials. A typical chart created with safety-histogram looks like this: 
 
 ![Example](https://github.com/RhoInc/safety-histogram/wiki/img/example.PNG)
@@ -14,7 +14,7 @@ Users can:
 * Filter the histogram for selected criteria, and see an updated chart (optional)
 * Show or hide normal ranges for the selected measure (optional)
 
-#Typical Usage
+# Typical Usage
 
 In the simplest case, using a dataset matching all default requirements, the chart can be created with a single line of code.
 
@@ -53,6 +53,6 @@ d3.csv('../data/ADBDS.csv', function(data) {
 
 Click [here](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/safety-histogram/) to open an interactive example.
 
-#Examples
+# Examples
 
 - [Safety Histogram with defaults](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/safety-histogram/)
