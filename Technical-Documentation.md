@@ -1,4 +1,4 @@
-# User Requirements
+# Technical Documentation
 Users can interact with a safety histogram in the following ways.
 
 ## Filter by Measure
