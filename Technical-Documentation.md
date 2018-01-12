@@ -23,3 +23,27 @@ Clicking on a bar will perform 3 actions:
 * Display the raw data records, including the subject identifier, result, lower limit of normal, and upper limit of normal
 * Lighten all of the bars not contained in the table
 * Display the number of records for the measure underneath the chart
+
+## Regression Tests
+### Controls
+- Confirm that the Measure filter is selected, the distribution of observations change
+- View x of x participants note at the top of the page: check that it updates when filters are applied
+- Confirm the ability to apply normal ranges by checking the Normal range box: a range rectangle should appear for each participant
+
+### Chart
+- Confirm a description of the range and # of records appears below the chart when the user mouses over a bar
+- Confirm that you can view a detailed listing of measure records by clicking on a bar in the chart: the number of records for the measure and selected range should appear underneath the chart
+- Confirm that the bars are not cut off on either end of the chart
+
+### Data Listing
+- Confirm # of records is visible in data listing header
+- Confirm the bottom of the data listing tab has pagination links
+- Confirm each default page displays 10 records
+- Confirm “>” pagination arrows link data records to the next page
+- Confirm “<” pagination arrows link data records to the previous page
+- Confirm pagination “>>” double arrows link data to the last pages of the data record
+- Confirm pagination “<<” double arrows link data to the first pages of the data record
+- Confirm that Search works to filter the data displayed in the listing
+- Confirm that Sort works in the listing by clicking on column headers
+- Confirm that you can export the displayed data to a csv via via the Export: CSV button
+- Confirm data listing resets when a new filter is applied
