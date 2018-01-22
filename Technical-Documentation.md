@@ -29,6 +29,11 @@ Clicking on a bar will perform 3 actions:
 - Confirm that the Measure filter is selected, the distribution of observations change
 - View x of x participants note at the top of the page: check that it updates when filters are applied
 - Confirm the ability to apply normal ranges by checking the Normal range box: a range rectangle should appear for each participant
+- Confirm that typing in a number into either the lower limit or upper limit control updates the x-axis domain accordingly and the chart is redrawn to match the new limits.
+- Confirm that the lower limit cannot be equal to or greater than the upper limit and the upper limit cannot be equal to or less than the lower limit. Entering this condition should cause the limits to flip automatically and always have the larger limit as the Upper Limit.
+- Confirm that the Reset Limits button resets the x-axis to the minimum and maximum values in the data.
+- Confirm that the y-axis changes when the x-axis controls are modified
+- Confirm that other controls (filtering, changing measures, etc.) work logically when using a custom x-axis.
 
 ### Chart
 - Confirm a description of the range and # of records appears below the chart when the user mouses over a bar
