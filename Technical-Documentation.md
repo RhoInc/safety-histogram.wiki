@@ -31,7 +31,8 @@ Clicking on a bar will perform 3 actions:
 
 ## Regression Tests
 ### Controls
-- Confirm that the Measure filter is selected, the distribution of observations change
+- Confirm that if the Measure filter is changed, the distribution of observations change
+- Confirm that different measures reflect different precisions, appropriate to their values
 - View x of x participants note at the top of the page: check that it updates when filters are applied
 - Confirm the ability to apply normal ranges by checking the Normal range box: a range rectangle should appear for each participant
 - Confirm that typing in a number into either the lower limit or upper limit control updates the x-axis domain accordingly and the chart is redrawn to match the new limits.
@@ -39,6 +40,9 @@ Clicking on a bar will perform 3 actions:
 - Confirm that the Reset Limits button resets the x-axis to the minimum and maximum values in the data.
 - Confirm that the y-axis changes when the x-axis controls are modified
 - Confirm that other controls (filtering, changing measures, etc.) work logically when using a custom x-axis. Example of an added filter: {"filters":[{"value_col":"SITE","label":"Site"}]}
+- Confirm that with a filter added, such as SITE, the x-axis does not change when changing the Site filter but leaving the same Measure selected. The x-axis domain should only change when the measure changes.
+- Confirm that if a filter is added for a variable that is not in the data, then a browser console warning is thrown. Add a made up filter such as {"filters":[{"value_col":"SOTE","label":"Sote"}]} and render the chart. Open the browser's developer tools to the Console view and look for the "The [ Sote ] filter has been removed because the variable does not exist." message.
+- Confirm that missing or non-numeric values in the dataset are handled and removed. View the same Console in the developer tools and look for the "xxxx missing or non-numeric results have been removed." warning message. Download the dataset, remove some numeric values, save the datset, and then upload the new version, and render the chart. The number of missing or non-numeric values shown in the warning message should increment accordingly.
 
 ### Chart
 - Confirm a description of the range and # of records appears below the chart when the user mouses over a bar
