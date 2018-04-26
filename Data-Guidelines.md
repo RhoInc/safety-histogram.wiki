@@ -3,7 +3,7 @@ Safety Histogram is initialized with JSON data files that match the format creat
 
 # Default Chart
 
-The following columns are expected in a data file used to create an instance of AE Timelines. A sample chart using this configuration is found [here](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/safety-histogram/).
+The following columns are expected in a data file used to create an instance of the Histogram. A sample chart using this configuration is found [here](https://rhoinc.github.io/safety-histogram/build/test-page/).
 
 ## Data Specification
 | Settings Variable | Variable            | Default | Required? |
