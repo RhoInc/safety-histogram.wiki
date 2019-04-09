@@ -132,7 +132,6 @@ a boolean that dictates whether the normal range will be displayed initially
 
 
 
-
 # Webcharts settings
 The object below contains Webcharts settings that define the safety-histogram chart as of version 2.3.0 of the Safety Histogram.
 
