@@ -1,18 +1,9 @@
-The most straightforward way to customize the Safety Histogram is by using a configuration object whose properties describe the behavior and appearance of the chart. Since the Safety Histogram is a Webcharts `chart` object, many default Webcharts settings are set in the [defaultSettings.js file](https://github.com/RhoInc/safety-outlier-explorer/blob/master/src/defaultSettings.js) as [described below](#webcharts-settings). Refer to the [Webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings.
+The most straightforward way to customize the Safety Histogram is by using a configuration object whose properties describe the behavior and appearance of the chart. Since the Safety Histogram is a Webcharts `chart` object, many default Webcharts settings are set in the [webchartsSettings.js file](https://github.com/RhoInc/safety-outlier-explorer/blob/master/src/configuration/webchartsSettings.js) as [described below](#webcharts-settings). Refer to the [Webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings.
 
 In addition to the standard Webcharts settings several custom settings not available in the base Webcharts library have been added to the Safety Histogram to facilitate data mapping and other custom functionality. These custom settings are described in detail below. All defaults can be overwritten by users.
 
 # Renderer-specific settings
-The sections below describe each safety-histogram setting as of version 2.2.0.
-
-## settings.id_col
-`string`
-
-a variable that contains IDs for each participant
-
-**default:** `"USUBJID"`
-
-
+The sections below describe each safety-histogram setting as of version 2.3.0.
 
 ## settings.measure_col
 `string`
@@ -20,15 +11,6 @@ a variable that contains IDs for each participant
 a variable that contains the names of each medical sign
 
 **default:** `"TEST"`
-
-
-
-## settings.unit_col
-`string`
-
-a variable that contains the units of each medical sign
-
-**default:** `"STRESU"`
 
 
 
@@ -41,12 +23,21 @@ a variable that contains the results for each medical sign; non-numeric results 
 
 
 
-## settings.normal_col_high
+## settings.id_col
 `string`
 
-a variable that contains the upper limit of normal of the medical sign
+a variable that contains IDs for each participant
 
-**default:** `"STNRHI"`
+**default:** `"USUBJID"`
+
+
+
+## settings.unit_col
+`string`
+
+a variable that contains the units of each medical sign
+
+**default:** `"STRESU"`
 
 
 
@@ -56,6 +47,15 @@ a variable that contains the upper limit of normal of the medical sign
 a variable that contains the lower limit of normal of the medical sign
 
 **default:** `"STNRLO"`
+
+
+
+## settings.normal_col_high
+`string`
+
+a variable that contains the upper limit of normal of the medical sign
+
+**default:** `"STNRHI"`
 
 
 
@@ -131,35 +131,43 @@ a boolean that dictates whether the normal range will be displayed initially
 **default:** `false`
 
 # Webcharts settings
-The object below contains each Webcharts setting as of version 2.2.0.
+The object below contains Webcharts settings that define the safety-histogram chart as of version 2.3.0 of the Safety Histogram.
 
 ```
 {
-    x: {
-        type: 'linear',
-        column: null, // set in syncSettings()
-        label: null, // set in syncSettings()
-        domain: [null, null], // set in preprocess callback
-        format: null, // set in preprocess callback
-        bin: 25
+    "x": {
+        "type": "linear",
+        "column": null,
+        "label": null,
+        "domain": [
+            null,
+            null
+        ],
+        "format": null,
+        "bin": 25
     },
-    y: {
-        type: 'linear',
-        column: null,
-        label: '# of Observations',
-        domain: [0, null],
-        format: '1d',
-        behavior: 'flex'
+    "y": {
+        "type": "linear",
+        "column": null,
+        "label": "# of Observations",
+        "domain": [
+            0,
+            null
+        ],
+        "format": "1d",
+        "behavior": "flex"
     },
-    marks: [
+    "marks": [
         {
-            per: [], // set in syncSettings()
-            type: 'bar',
-            summarizeY: 'count',
-            summarizeX: 'mean',
-            attributes: { 'fill-opacity': 0.75 }
+            "per": [],
+            "type": "bar",
+            "summarizeY": "count",
+            "summarizeX": "mean",
+            "attributes": {
+                "fill-opacity": 0.75
+            }
         }
     ],
-    aspect: 3
+    "aspect": 3
 }
 ```
