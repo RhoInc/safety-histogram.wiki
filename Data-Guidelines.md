@@ -1,22 +1,21 @@
-Safety Histogram is initialized with JSON data files that match the format created by [d3.csv()](https://github.com/d3/d3-3.x-api-reference/blob/master/CSV.md). The chart expects an [ADaM-esque](https://www.cdisc.org/system/files/members/standard/foundational/adam/analysis_data_model_v2.1.pdf) data structure by default, but can be customized to work with any dataset that contains one row per participant per time point per measure and includes the required columns specified below.
+The Safety Histogram accepts [JSON](https://en.wikipedia.org/wiki/JSON) data of the format returned by [`d3.csv()`](https://github.com/d3/d3-3.x-api-reference/blob/master/CSV.md). The renderer visualizes clinical medical signs data with **one row per measurement** plus the required variables specified below.
 
-## Default Chart
+## Data structure
+one record per measurement
 
-The following columns are expected in a data file used to create an instance of the Histogram. A sample chart using this configuration is found [here](https://rhoinc.github.io/safety-histogram/build/test-page/).
+## Data specification
+required and optional variables:
 
-### Data Specification
-| Settings Variable | Variable            | Default | Required? |
-|-------------------|---------------------|---------|-----------|
-| id_col            | Participant ID      | USUBJID | Y         |
-| measure_col       | Measure             | TEST    | Y         |
-| value_col         | Value               | STRESN  | Y         |
-| unit_col          | Unit                | STRESU  |           |
-| normal_col_low    | Normal Range - Low  | STRNLO  |           |
-| normal_col_high   | Normal Range - High | STRNHI  |           |
-
-### Settings
-No customization is needed to initialize a chart when the `data` object contains all default variables above.
-Just pass an empty object (`{}`) for `settings` and initialize the chart like so: `safetyHistogram('body', {}).init(data)`.
+| Setting | Default | Data Type | Description | Required? |
+|:--------|:--------|:----------|:------------|:---------:|
+|`measure_col`|_TEST_|**character**|a variable that contains the names of each medical sign|**Yes**|
+|`value_col`|_STRESN_|**numeric**|a variable that contains the results for each medical sign; non-numeric results are removed with a notification thrown to the log|**Yes**|
+|`id_col`|_USUBJID_|**character**|a variable that contains IDs for each participant||
+|`unit_col`|_STRESU_|**character**|a variable that contains the units of each medical sign||
+|`normal_col_low`|_STNRLO_|**numeric**|a variable that contains the lower limit of normal of the medical sign||
+|`normal_col_high`|_STNRHI_|**numeric**|a variable that contains the upper limit of normal of the medical sign||
+|`filters[]`||**either**|an array of variables and metadata that will appear in the controls as data filters||
+|`details[]`||**either**|an array of variables and metadata that will appear in the data listing||
 
 ## Customized Chart with Queries
 The following data specs and chart settings can be used to create a chart with several custom filters, including Sex, Race and Query Status. A sample chart using this configuration is found [here](https://rhoinc.github.io/viz-library/examples/0011-safetyExplorer-queries/safety-histogram/).
