@@ -53,6 +53,10 @@ Clicking on a bar will perform 3 actions:
 - Confirm changing the Quantity sets the Algorithm control to Custom and sets the Width input to the range of the data divided by the number of bins
 - Confirm that changing the input to a value less than 1 is not valid and get's rounded to 1 when you tab out
 - Confirm that when you enter a non-integer and tab out, the input rounds to the nearest integer
+- Verify a new control labeled Algorithm appears in the Bins group of controls with these options: Square-root choice, Sturges formula, Rice Rule, Scotts normal reference rule, Freedman-Diaconis choice, Shimazaki and Shinomotos choice, Custom
+- Confirm that if you select an algorithm other than "Custom", the following occurs: The algorithm returns the number of bins and the width of each bin, the Quantity and Width inputs update accordingly, the info icon updates with a link to an description of the algorithm
+- Confirm the number of bins in the Quantity input matches the number of bars in the chart
+- Confirm the width of each bin in the Width input matches the width of the bars in the chart  
 
 ### Chart
 - Confirm a description of the range and # of records appears below the chart when the user mouses over a bar
