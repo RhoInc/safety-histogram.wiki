@@ -49,6 +49,10 @@ Clicking on a bar will perform 3 actions:
 - Confirm that if you set Initial Medical Sign to an existent value (like IgE) and render, then the chart defaults to the specified measure, but with units attached.
 - Confirm that if you set Unit to a non-existent value, then the chart will render, but the units no longer appear beside the Measure names in the filter, or along the x-axis.
 - Confirm that specifying a non-existent value for a required field (such as Measure/Medical Sign or Result) and rendering the charts results in a "variable does not exist error" printed to both the console and the container element, and the chart is then destroyed.
+- Verify a control labeled Quantity appears in the Bins group of controls.
+- Confirm changing the Quantity sets the Algorithm control to Custom and sets the Width input to the range of the data divided by the number of bins
+- Confirm that changing the input to a value less than 1 is not valid and get's rounded to 1 when you tab out
+- Confirm that when you enter a non-integer and tab out, the input rounds to the nearest integer
 
 ### Chart
 - Confirm a description of the range and # of records appears below the chart when the user mouses over a bar
