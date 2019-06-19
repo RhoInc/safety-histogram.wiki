@@ -56,7 +56,10 @@ Clicking on a bar will perform 3 actions:
 - Verify a new control labeled Algorithm appears in the Bins group of controls with these options: Square-root choice, Sturges formula, Rice Rule, Scotts normal reference rule, Freedman-Diaconis choice, Shimazaki and Shinomotos choice, Custom
 - Confirm that if you select an algorithm other than "Custom", the following occurs: The algorithm returns the number of bins and the width of each bin, the Quantity and Width inputs update accordingly, the info icon updates with a link to an description of the algorithm
 - Confirm the number of bins in the Quantity input matches the number of bars in the chart
-- Confirm the width of each bin in the Width input matches the width of the bars in the chart  
+- Confirm the width of each bin in the Width input matches the width of the bars in the chart
+- Verify that a control labeled X-axis Ticks appears with two radio buttons: linear and bin boundaries
+- Confirm that when set to linear, the x-axis ticks should be spaced evenly along the x-axis but not necessarily at the boundaries between the bars/bins  
+- Confirm that when set to bin boundaries, the x-axis ticks should appear at the boundaries between each bar/bin
 
 ### Chart
 - Confirm a description of the range and # of records appears below the chart when the user mouses over a bar
@@ -70,6 +73,7 @@ Clicking on a bar will perform 3 actions:
 - Confirm that when 2 empty bins are next to each, tick labels still appear (Settings you can try to test: Alkaline phosphatase, X-Axis limits 1.62/2.87 Bins: 14/.09, can use linear or bin boundaries)
 - Confirm that setting the x-axis limits wider than the defaults still has the bin boundaries extend to the edge of the charting canvas rather than to the edge of the histogram
 - Confirm that the linear radio button is checked on default and that the x-axis displays evenly spaced ticks, both in distance and in range
+- Confirm that the footnote that appears when hovering over a bar or after clicking a bar should detail the number of records as well as the range of values that bar encompasses (Ex: Click a bar: Table displays 34 records with Alkaline phosphatase (ALP) (μkat/L) values greater than or equal to 1.53 and less than 1.72
 
 ### Data Listing
 - Confirm # of records is visible in data listing header
