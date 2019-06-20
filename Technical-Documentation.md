@@ -74,6 +74,7 @@ Clicking on a bar will perform 3 actions:
 - Confirm that setting the x-axis limits wider than the defaults still has the bin boundaries extend to the edge of the charting canvas rather than to the edge of the histogram
 - Confirm that the linear radio button is checked on default and that the x-axis displays evenly spaced ticks, both in distance and in range
 - Confirm that the footnote that appears when hovering over a bar or after clicking a bar should detail the number of records as well as the range of values that bar encompasses (Ex: Click a bar: Table displays 34 records with Alkaline phosphatase (ALP) (μkat/L) values greater than or equal to 1.53 and less than 1.72
+- Confirm that when you add a huge outlier to the data, the x-axis tick labels do not overlap (Ex. like 10,000 for Albumin)
 
 ### Data Listing
 - Confirm # of records is visible in data listing header
