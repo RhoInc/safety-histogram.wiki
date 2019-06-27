@@ -65,7 +65,7 @@ Clicking on a bar will perform 3 actions:
 - Confirm a description of the range and # of records appears below the chart when the user mouses over a bar
 - Confirm that you can view a detailed listing of measure records by clicking on a bar in the chart: the number of records for the measure and selected range should appear underneath the chart
 - Confirm that the bars are not cut off on either end of the chart
-- Confirm that a value representing the lower and upper limit of each bar should appear to the left and right at the bottom of each bar on the x-axis.
+- Confirm that a value representing the lower and upper limit of each bar should appear to the left and right at the bottom of each bar on the x-axis when the bin boundaries radio button is selected.
 - Confirm that when using a filter, the number of bins/columns displayed updates depending on the number of records displayed. (To check this: 1. Add a filter for VISIT. 2. Render the chart. 3. Flip through the VISIT dropdown and view the columns in the chart).
 - Confirm that when data is filtered by something other than Measure, the Zoom button can be used to set the x-domain to the range of the filtered data.
 - Confirm that hovering/clicking anywhere in the chart highlights the bar underneath the mouse vertically, regardless of whether the mouse is over the bar itself.
