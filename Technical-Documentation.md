@@ -29,7 +29,7 @@ Clicking on a bar will perform 3 actions:
 * Lighten all of the bars not contained in the table
 * Display the number of records for the measure underneath the chart
 
-##Regression Tests
+## Regression Tests
 
 Controls
 - Confirm that if the Measure filter is changed, the distribution of observations change
