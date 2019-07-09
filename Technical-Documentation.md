@@ -29,8 +29,9 @@ Clicking on a bar will perform 3 actions:
 * Lighten all of the bars not contained in the table
 * Display the number of records for the measure underneath the chart
 
-## Regression Tests
-### Controls
+##Regression Tests
+
+Controls
 - Confirm that if the Measure filter is changed, the distribution of observations change
 - Confirm that different measures reflect different precisions, appropriate to their values
 - View x of x participants note at the top of the page: check that it updates when filters are applied
@@ -58,10 +59,11 @@ Clicking on a bar will perform 3 actions:
 - Confirm the number of bins in the Quantity input matches the number of bars in the chart
 - Confirm the width of each bin in the Width input matches the width of the bars in the chart
 - Verify that a control labeled X-axis Ticks appears with two radio buttons: linear and bin boundaries
-- Confirm that when set to linear, the x-axis ticks should be spaced evenly along the x-axis but not necessarily at the boundaries between the bars/bins  
+- Confirm that when set to linear, the x-axis ticks should be spaced evenly along the x-axis but not necessarily at the boundaries between the bars/bins
 - Confirm that when set to bin boundaries, the x-axis ticks should appear at the boundaries between each bar/bin
 
-### Chart
+Chart
+
 - Confirm a description of the range and # of records appears below the chart when the user mouses over a bar
 - Confirm that you can view a detailed listing of measure records by clicking on a bar in the chart: the number of records for the measure and selected range should appear underneath the chart
 - Confirm that the bars are not cut off on either end of the chart
@@ -76,7 +78,8 @@ Clicking on a bar will perform 3 actions:
 - Confirm that the footnote that appears when hovering over a bar or after clicking a bar should detail the number of records as well as the range of values that bar encompasses (Ex: Click a bar: Table displays 34 records with Alkaline phosphatase (ALP) (μkat/L) values greater than or equal to 1.53 and less than 1.72
 - Confirm that when you add a huge outlier to the data, the x-axis tick labels do not overlap (Ex. like 10,000 for Albumin)
 
-### Data Listing
+Data Listing
+
 - Confirm # of records is visible in data listing header
 - Confirm the bottom of the data listing tab has pagination links
 - Confirm each default page displays 10 records
