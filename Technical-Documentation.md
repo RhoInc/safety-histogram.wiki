@@ -77,6 +77,15 @@ Chart
 - Confirm that the linear radio button is checked on default and that the x-axis displays evenly spaced ticks, both in distance and in range
 - Confirm that the footnote that appears when hovering over a bar or after clicking a bar should detail the number of records as well as the range of values that bar encompasses (Ex: Click a bar: Table displays 34 records with Alkaline phosphatase (ALP) (μkat/L) values greater than or equal to 1.53 and less than 1.72
 - Confirm that when you add a huge outlier to the data, the x-axis tick labels do not overlap (Ex. like 10,000 for Albumin)
+- Verify an annotation appears in the top right of the chart labeled Normality: with a p-value and an info icon
+- Verify hovering over the p-value displays information about the statistical test
+- Verify clicking the info icon opens the relevant Wikipedia page
+- Verify the p-value updates upon selecting a different measure
+(use these test notes for the following 4 tests  )
+- Verify a dropdown labeled Group by appears to the right of the histogram
+- Select an option from the Group by dropdown and verify a histogram appears for each value of the selected option
+- Confirm that selecting None from the dropdown makes the grouped histograms disappear
+- Verify the grouped histograms update upon selecting a different measure
 
 Data Listing
 
