@@ -81,11 +81,31 @@ Chart
 - Verify hovering over the p-value displays information about the statistical test
 - Verify clicking the info icon opens the relevant Wikipedia page
 - Verify the p-value updates upon selecting a different measure
-(use these test notes for the following 4 tests  )
+(use these test notes for the following 4 tests [TEST NOTES](https://rhoinc.github.io/CAT/?re=c2FmZXR5LWhpc3RvZ3JhbQ==&ve=Z3JvdXAtY29tcGFyaXNvbnM=&de=Y2xpbmljYWwtdHJpYWxzL3JlbmRlcmVyLXNwZWNpZmljL2FkYmRzLmNzdg==&se=ewogIm1lYXN1cmVfY29sIjogIlRFU1QiLAogInZhbHVlX2NvbCI6ICJTVFJFU04iLAogImlkX2NvbCI6ICJVU1VCSklEIiwKICJ1bml0X2NvbCI6ICJTVFJFU1UiLAogIm5vcm1hbF9jb2xfbG93IjogIlNUTlJMTyIsCiAibm9ybWFsX2NvbF9oaWdoIjogIlNUTlJISSIsCiAiZ3JvdXBzIjogWwogIHsKICAgImxhYmVsIjogIlNleCIsCiAgICJ2YWx1ZV9jb2wiOiAiU0VYIgogIH0sCiAgewogICAibGFiZWwiOiAiVHJlYXRtZW50IEdyb3VwIiwKICAgInZhbHVlX2NvbCI6ICJBUk0iCiAgfSwKICB7CiAgICJsYWJlbCI6ICJSYWNlIiwKICAgInZhbHVlX2NvbCI6ICJSQUNFIgogIH0sCiAgewogICAibGFiZWwiOiAiU2l0ZSIsCiAgICJ2YWx1ZV9jb2wiOiAiU0lURSIKICB9CiBdLAogImJpbl9hbGdvcml0aG0iOiAiU2NvdHQncyBub3JtYWwgcmVmZXJlbmNlIHJ1bGUiLAogIm5vcm1hbF9yYW5nZSI6IHRydWUsCiAiZGlzcGxheV9ub3JtYWxfcmFuZ2UiOiBmYWxzZSwKICJhbm5vdGF0ZV9iaW5fYm91bmRhcmllcyI6IGZhbHNlLAogInRlc3Rfbm9ybWFsaXR5IjogZmFsc2UsCiAiY29tcGFyZV9kaXN0cmlidXRpb25zIjogZmFsc2UKfQ==&draw&controls=min))
 - Verify a dropdown labeled Group by appears to the right of the histogram
 - Select an option from the Group by dropdown and verify a histogram appears for each value of the selected option
 - Confirm that selecting None from the dropdown makes the grouped histograms disappear
 - Verify the grouped histograms update upon selecting a different measure
+(Use these test notes for the following 2 tests [TEST NOTES](https://rhoinc.github.io/CAT/?re=c2FmZXR5LWhpc3RvZ3JhbQ==&ve=Z3JvdXAtY29tcGFyaXNvbnM=&de=Y2xpbmljYWwtdHJpYWxzL3JlbmRlcmVyLXNwZWNpZmljL2FkYmRzLmNzdg==&se=ewogIm1lYXN1cmVfY29sIjogIlRFU1QiLAogInZhbHVlX2NvbCI6ICJTVFJFU04iLAogImlkX2NvbCI6ICJVU1VCSklEIiwKICJ1bml0X2NvbCI6ICJTVFJFU1UiLAogIm5vcm1hbF9jb2xfbG93IjogIlNUTlJMTyIsCiAibm9ybWFsX2NvbF9oaWdoIjogIlNUTlJISSIsCiAiYmluX2FsZ29yaXRobSI6ICJTY290dCdzIG5vcm1hbCByZWZlcmVuY2UgcnVsZSIsCiAibm9ybWFsX3JhbmdlIjogdHJ1ZSwKICJkaXNwbGF5X25vcm1hbF9yYW5nZSI6IGZhbHNlLAogImFubm90YXRlX2Jpbl9ib3VuZGFyaWVzIjogZmFsc2UsCiAidGVzdF9ub3JtYWxpdHkiOiBmYWxzZSwKICJjb21wYXJlX2Rpc3RyaWJ1dGlvbnMiOiBmYWxzZQp9&draw&controls=min))
+- Confirm that the vertical sidebar appears after zooming in.
+- Scroll to the bottom and mouse over and out of the chart and verify the page does not re-position on mouse-out.
+(Use these test notes for the following 5 tests [TEST NOTES](https://rhoinc.github.io/CAT/?re=c2FmZXR5LWhpc3RvZ3JhbQ==&ve=Z3JvdXAtY29tcGFyaXNvbnM=&de=Y2xpbmljYWwtdHJpYWxzL3JlbmRlcmVyLXNwZWNpZmljL2FkYmRzLmNzdg==&se=ewogIm1lYXN1cmVfY29sIjogIlRFU1QiLAogInZhbHVlX2NvbCI6ICJTVFJFU04iLAogImlkX2NvbCI6ICJVU1VCSklEIiwKICJ1bml0X2NvbCI6ICJTVFJFU1UiLAogIm5vcm1hbF9jb2xfbG93IjogIlNUTlJMTyIsCiAibm9ybWFsX2NvbF9oaWdoIjogIlNUTlJISSIsCiAiZ3JvdXBzIjogWwogIHsKICAgImxhYmVsIjogIlNleCIsCiAgICJ2YWx1ZV9jb2wiOiAiU0VYIgogIH0sCiAgewogICAibGFiZWwiOiAiVHJlYXRtZW50IEdyb3VwIiwKICAgInZhbHVlX2NvbCI6ICJBUk0iCiAgfSwKICB7CiAgICJsYWJlbCI6ICJSYWNlIiwKICAgInZhbHVlX2NvbCI6ICJSQUNFIgogIH0sCiAgewogICAibGFiZWwiOiAiU2l0ZSIsCiAgICJ2YWx1ZV9jb2wiOiAiU0lURSIKICB9CiBdLAogImJpbl9hbGdvcml0aG0iOiAiU2NvdHQncyBub3JtYWwgcmVmZXJlbmNlIHJ1bGUiLAogIm5vcm1hbF9yYW5nZSI6IHRydWUsCiAiZGlzcGxheV9ub3JtYWxfcmFuZ2UiOiBmYWxzZSwKICJhbm5vdGF0ZV9iaW5fYm91bmRhcmllcyI6IGZhbHNlLAogInRlc3Rfbm9ybWFsaXR5IjogZmFsc2UsCiAiY29tcGFyZV9kaXN0cmlidXRpb25zIjogdHJ1ZQp9&draw&controls=min)
+- Select an option from the Group by dropdown
+- Verify an annotation appears in the top right of the each grouped histogram chart with a p-value and an info icon
+- Verify hovering over a p-value displays information about the statistical test
+- Verify clicking an info icon opens the relevant Wikipedia page
+- Verify the p-values update upon selecting a different measure
+(Use these test notes for the following 9 tests [TEST NOTES](https://rhoinc.github.io/CAT/?re=c2FmZXR5LWhpc3RvZ3JhbQ==&ve=Z3JvdXAtY29tcGFyaXNvbnM=&de=Y2xpbmljYWwtdHJpYWxzL3JlbmRlcmVyLXNwZWNpZmljL2FkYmRzLmNzdg==&se=ewogIm1lYXN1cmVfY29sIjogIlRFU1QiLAogInZhbHVlX2NvbCI6ICJTVFJFU04iLAogImlkX2NvbCI6ICJVU1VCSklEIiwKICJ1bml0X2NvbCI6ICJTVFJFU1UiLAogIm5vcm1hbF9jb2xfbG93IjogIlNUTlJMTyIsCiAibm9ybWFsX2NvbF9oaWdoIjogIlNUTlJISSIsCiAiZ3JvdXBzIjogWwogIHsKICAgImxhYmVsIjogIlNleCIsCiAgICJ2YWx1ZV9jb2wiOiAiU0VYIgogIH0sCiAgewogICAibGFiZWwiOiAiVHJlYXRtZW50IEdyb3VwIiwKICAgInZhbHVlX2NvbCI6ICJBUk0iCiAgfSwKICB7CiAgICJsYWJlbCI6ICJSYWNlIiwKICAgInZhbHVlX2NvbCI6ICJSQUNFIgogIH0sCiAgewogICAibGFiZWwiOiAiU2l0ZSIsCiAgICJ2YWx1ZV9jb2wiOiAiU0lURSIKICB9CiBdLAogImJpbl9hbGdvcml0aG0iOiAiU2NvdHQncyBub3JtYWwgcmVmZXJlbmNlIHJ1bGUiLAogIm5vcm1hbF9yYW5nZSI6IHRydWUsCiAiZGlzcGxheV9ub3JtYWxfcmFuZ2UiOiBmYWxzZSwKICJhbm5vdGF0ZV9iaW5fYm91bmRhcmllcyI6IGZhbHNlLAogInRlc3Rfbm9ybWFsaXR5IjogZmFsc2UsCiAiY29tcGFyZV9kaXN0cmlidXRpb25zIjogZmFsc2UKfQ==&draw&controls=min)
+- Select an option from Group by dropdown
+- Verify hovering over a bar in a grouped histogram highlights the corresponding bar in the main histogram and all other grouped histograms
+- Verify hovering over a bar in the main histogram highlights the corresponding bar in all grouped histograms
+- Verify hovering over a bar in the grouped histogram displays information about the group in the footnote beneath the main chart
+- Verify clicking a bar in a grouped histogram displays a listing of records corresponding to only that group
+- Verify clicking a bar in a grouped histogram increases the opacity of the clicked bar and reduces the opacity of all bars in the main chart, in the other grouped charts, and in the clicked chart
+- Verify clicking a bar in the main chart after clicking a bar in a grouped chart resets the opacity of the previously clicked bar
+- Verify clicking a bar in a grouped chart after clicking a bar in the main chart resets the opacity of the previously clicked bar
+- Verify clicking the underlined footnote beneath the main chart resets the opacity of all bars and removes the listing
+
 
 Data Listing
 
