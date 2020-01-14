@@ -105,7 +105,11 @@ Chart
 - Verify clicking a bar in the main chart after clicking a bar in a grouped chart resets the opacity of the previously clicked bar
 - Verify clicking a bar in a grouped chart after clicking a bar in the main chart resets the opacity of the previously clicked bar
 - Verify clicking the underlined footnote beneath the main chart resets the opacity of all bars and removes the listing
-
+(Use this setting for the following test [TEST NOTES](https://rhoinc.github.io/CAT/?re=c2FmZXR5LWhpc3RvZ3JhbQ==&ve=Z3JvdXAtY29tcGFyaXNvbnM=&de=Y2xpbmljYWwtdHJpYWxzL3JlbmRlcmVyLXNwZWNpZmljL2FkYmRzLmNzdg==&se=ewogIm1lYXN1cmVfY29sIjogIlRFU1QiLAogInZhbHVlX2NvbCI6ICJTVFJFU04iLAogImlkX2NvbCI6ICJVU1VCSklEIiwKICJ1bml0X2NvbCI6ICJTVFJFU1UiLAogIm5vcm1hbF9jb2xfbG93IjogIlNUTlJMTyIsCiAibm9ybWFsX2NvbF9oaWdoIjogIlNUTlJISSIsCiAiYmluX2FsZ29yaXRobSI6ICJTY290dCdzIG5vcm1hbCByZWZlcmVuY2UgcnVsZSIsCiAibm9ybWFsX3JhbmdlIjogdHJ1ZSwKICJkaXNwbGF5X25vcm1hbF9yYW5nZSI6IGZhbHNlLAogImFubm90YXRlX2Jpbl9ib3VuZGFyaWVzIjogZmFsc2UsCiAidGVzdF9ub3JtYWxpdHkiOiBmYWxzZSwKICJjb21wYXJlX2Rpc3RyaWJ1dGlvbnMiOiBmYWxzZQp9&draw)
+- In CAT underneath 3. Customize the Chart, click the radio button labeled text. Verify a setting appears in the settings object named display_normal_range.
+(Use these test notes for the following 2 tests [TEST NOTES](https://rhoinc.github.io/CAT/?re=c2FmZXR5LWhpc3RvZ3JhbQ==&ve=Z3JvdXAtY29tcGFyaXNvbnM=&de=Y2xpbmljYWwtdHJpYWxzL3JlbmRlcmVyLXNwZWNpZmljL2FkYmRzLmNzdg==&se=ewogIm1lYXN1cmVfY29sIjogIlRFU1QiLAogInZhbHVlX2NvbCI6ICJTVFJFU04iLAogImlkX2NvbCI6ICJVU1VCSklEIiwKICJ1bml0X2NvbCI6ICJTVFJFU1UiLAogIm5vcm1hbF9jb2xfbG93IjogIlNUTlJMTyIsCiAibm9ybWFsX2NvbF9oaWdoIjogIlNUTlJISSIsCiAiZ3JvdXBzIjogWwogIHsKICAgImxhYmVsIjogIlNleCIsCiAgICJ2YWx1ZV9jb2wiOiAiU0VYIgogIH0sCiAgewogICAibGFiZWwiOiAiVHJlYXRtZW50IEdyb3VwIiwKICAgInZhbHVlX2NvbCI6ICJBUk0iCiAgfSwKICB7CiAgICJsYWJlbCI6ICJSYWNlIiwKICAgInZhbHVlX2NvbCI6ICJSQUNFIgogIH0sCiAgewogICAibGFiZWwiOiAiU2l0ZSIsCiAgICJ2YWx1ZV9jb2wiOiAiU0lURSIKICB9CiBdLAogImJpbl9hbGdvcml0aG0iOiAiU2NvdHQncyBub3JtYWwgcmVmZXJlbmNlIHJ1bGUiLAogIm5vcm1hbF9yYW5nZSI6IHRydWUsCiAiZGlzcGxheV9ub3JtYWxfcmFuZ2UiOiBmYWxzZSwKICJhbm5vdGF0ZV9iaW5fYm91bmRhcmllcyI6IGZhbHNlLAogInRlc3Rfbm9ybWFsaXR5IjogZmFsc2UsCiAiY29tcGFyZV9kaXN0cmlidXRpb25zIjogZmFsc2UKfQ==&draw&controls=min) )
+- Select an option from the Group by dropdown. Click bars in the grouped charts and in the main chart and try to get two bars highlighted.
+- Confirm the 2 bars don't highlight.
 
 Data Listing
 
